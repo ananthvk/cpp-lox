@@ -1,5 +1,5 @@
 #include "allocator.hpp"
-#include "debug.hpp"
+#include "debug_vm.hpp"
 #include "deserializer.hpp"
 #include "file_header.hpp"
 #include "gc.hpp"
